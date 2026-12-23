@@ -68,7 +68,7 @@ pathspec==0.9.0
 patsy==0.5.2
 pexpect==4.8.0
 pickleshare==0.7.5
-Pillow==9.1.1
+Pillow==13.0.0
 platformdirs==2.5.2
 prometheus-client==0.14.1
 prompt-toolkit==3.0.29
